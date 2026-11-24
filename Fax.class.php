@@ -95,11 +95,9 @@ class Fax extends FreePBX_Helpers implements BMO
 						break;
 
 						case 'text':
-							$input = htmlspecialchars($input);
 							break;
 
 						case 'email':
-							$input = htmlspecialchars($input);
 							if (! filter_var($input, FILTER_VALIDATE_EMAIL))
 							{
 								$input = $v['default'];
