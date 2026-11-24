@@ -37,7 +37,7 @@ $settings['papersize'] ??= 'letter';
 				<i class="fa fa-question-circle fpbx-help-icon" data-for="headerinfo"></i>
 			</div>
 			<div class="col-md-9">
-				<input type="text" class="form-control" id="headerinfo" name="headerinfo" value="<?php echo $settings['headerinfo'] ?? ""; ?>">
+				<input type="text" class="form-control" id="headerinfo" name="headerinfo" value="<?php echo htmlspecialchars($settings['headerinfo'] ?? '', ENT_QUOTES, 'UTF-8'); ?>">
 			</div>
 		</div>
 	</div>
@@ -57,7 +57,7 @@ $settings['papersize'] ??= 'letter';
 				<i class="fa fa-question-circle fpbx-help-icon" data-for="localstationid"></i>
 			</div>
 			<div class="col-md-9">
-				<input type="text" class="form-control" id="localstationid" name="localstationid" value="<?php echo $settings['localstationid'] ?? ""; ?>">
+				<input type="text" class="form-control" id="localstationid" name="localstationid" value="<?php echo htmlspecialchars($settings['localstationid'] ?? "", ENT_QUOTES, 'UTF-8'); ?>">
 			</div>
 		</div>
 	</div>
@@ -77,7 +77,7 @@ $settings['papersize'] ??= 'letter';
 				<i class="fa fa-question-circle fpbx-help-icon" data-for="sender_address"></i>
 			</div>
 			<div class="col-md-9">
-				<input type="text" class="form-control" id="sender_address" name="sender_address" value="<?php echo $settings['sender_address'] ?? ""; ?>">
+				<input type="text" class="form-control" id="sender_address" name="sender_address" value="<?php echo htmlspecialchars($settings['sender_address'] ?? "", ENT_QUOTES, 'UTF-8'); ?>">
 			</div>
 		</div>
 	</div>
@@ -100,7 +100,7 @@ $settings['papersize'] ??= 'letter';
 				<i class="fa fa-question-circle fpbx-help-icon" data-for="fax_rx_email"></i>
 			</div>
 			<div class="col-md-9">
-				<input type="text" class="form-control" id="fax_rx_email" name="fax_rx_email" value="<?php echo $settings['fax_rx_email'] ?? ""; ?>">
+				<input type="text" class="form-control" id="fax_rx_email" name="fax_rx_email" value="<?php echo htmlspecialchars($settings['fax_rx_email'] ?? "", ENT_QUOTES, 'UTF-8'); ?>">
 			</div>
 		</div>
 	</div>
@@ -231,7 +231,7 @@ $settings['papersize'] ??= 'letter';
 <?php endif ?>
 
 <!--Always Allow Legacy Mode-->
-<input type="hidden" id="legacy_mode" name="legacy_mode" value="<?php echo $settings['legacy_mode'] ?? 'no'?>">
+<input type="hidden" id="legacy_mode" name="legacy_mode" value="<?php echo htmlspecialchars($settings['legacy_mode'] ?? 'no', ENT_QUOTES, 'UTF-8'); ?>">
 
 <?php
 //add hooks
