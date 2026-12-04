@@ -24,7 +24,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: 1.3\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-20 06:29+0000\n"
+"POT-Creation-Date: 2026-12-04 09:33+0000\n"
 "PO-Revision-Date: 2015-05-01 23:11+0200\n"
 "Last-Translator: Yuriy <alliancesko@gmail.com>\n"
 "Language-Team: Russian <http://weblate.freepbx.org/projects/freepbx/fax/"
@@ -71,7 +71,7 @@ msgstr "Добавить конфигурацию, опции и интерфе�
 msgid "Always Generate Detection Code"
 msgstr "Всегда генерировать код распознавания"
 
-#: bin/fax2mail.php:114
+#: bin/fax2mail.php:116
 #, php-format
 msgid "At: %s"
 msgstr ""
@@ -163,12 +163,12 @@ msgstr ""
 "устаревшего режима детектирования факса, если маршрут по прежнему использует "
 "этот режим и не указан никакой другой адрес эл. почты."
 
-#: bin/fax2mail.php:79
+#: bin/fax2mail.php:81
 #, php-format
 msgid "Email-fax dying, file %s not found!"
 msgstr ""
 
-#: bin/fax2mail.php:47
+#: bin/fax2mail.php:49
 msgid ""
 "Email-fax dying, no destination found (User has no email!) and we arent "
 "keeping the file!"
@@ -186,11 +186,11 @@ msgstr "Разрешить этому пользователю принимат�
 msgid "Enabled"
 msgstr "Включено"
 
-#: bin/fax2mail.php:132
+#: bin/fax2mail.php:134
 msgid "Enclosed, please find a new fax"
 msgstr ""
 
-#: bin/fax2mail.php:128
+#: bin/fax2mail.php:130
 #, php-format
 msgid "Enclosed, please find a new fax from: %s"
 msgstr ""
@@ -247,7 +247,7 @@ msgstr ""
 msgid "Fax Options"
 msgstr "Опции факса"
 
-#: Fax.class.php:944 bin/fax2mail.php:56
+#: Fax.class.php:944 bin/fax2mail.php:58
 msgid "Fax Recipient"
 msgstr "Получатель факсов"
 
@@ -264,7 +264,7 @@ msgstr ""
 msgid "Fax user %s"
 msgstr "Пользватель факса %s"
 
-#: bin/fax2mail.php:118 bin/fax2mail.php:140
+#: bin/fax2mail.php:120 bin/fax2mail.php:142
 #, php-format
 msgid "For: %s"
 msgstr ""
@@ -348,12 +348,12 @@ msgstr "Минимальная скорость передачи"
 msgid "Minimum transfer rate used during fax rate negotiation."
 msgstr "Минимальная скорость передачи для распознавания скорости факсов."
 
-#: bin/fax2mail.php:97
+#: bin/fax2mail.php:99
 #, php-format
 msgid "New fax from: %s"
 msgstr ""
 
-#: bin/fax2mail.php:101
+#: bin/fax2mail.php:103
 msgid "New fax received"
 msgstr ""
 
@@ -382,7 +382,7 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: bin/fax2mail.php:115 bin/fax2mail.php:136
+#: bin/fax2mail.php:117 bin/fax2mail.php:138
 #, php-format
 msgid "On: %s"
 msgstr ""
@@ -391,7 +391,7 @@ msgstr ""
 msgid "Outgoing Email address"
 msgstr ""
 
-#: bin/fax2mail.php:90
+#: bin/fax2mail.php:92
 msgid "Outgoing fax results"
 msgstr ""
 
@@ -412,7 +412,7 @@ msgstr ""
 msgid "Read fax user settings"
 msgstr ""
 
-#: bin/fax2mail.php:135
+#: bin/fax2mail.php:137
 #, php-format
 msgid "Received & processed: %s"
 msgstr ""
@@ -432,7 +432,7 @@ msgid ""
 "specify a size that size will be used."
 msgstr ""
 
-#: bin/fax2mail.php:112
+#: bin/fax2mail.php:114
 #, php-format
 msgid "Sent to %s"
 msgstr ""
@@ -449,7 +449,7 @@ msgstr ""
 "Sip: использовать распознавание факса в канале Sip (t38). Требуется asterisk "
 "1.6.2 или выше и опция 'faxdetect=yes' в sip конфигурационных файлах"
 
-#: bin/fax2mail.php:113
+#: bin/fax2mail.php:115
 #, php-format
 msgid "Status: %s"
 msgstr ""
@@ -492,7 +492,7 @@ msgid ""
 "address defined so they will not be able to receive faxes over email,"
 msgstr ""
 
-#: bin/fax2mail.php:137
+#: bin/fax2mail.php:139
 #, php-format
 msgid "Via: %s"
 msgstr ""

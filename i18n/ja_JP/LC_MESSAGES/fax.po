@@ -37,7 +37,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: FreePBX 2.10.0.6\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2023-03-20 06:29+0000\n"
+"POT-Creation-Date: 2026-12-04 09:33+0000\n"
 "PO-Revision-Date: 2014-02-25 03:44+0200\n"
 "Last-Translator: Chise Mishima <c.mishima@qloog.com>\n"
 "Language-Team: Japanese <http://192.168.30.85/projects/freepbx/fax/ja/>\n"
@@ -82,7 +82,7 @@ msgstr "インバウンドFaxのためのオプションとGUIの設定の追加
 msgid "Always Generate Detection Code"
 msgstr "常に検知コードを生成"
 
-#: bin/fax2mail.php:114
+#: bin/fax2mail.php:116
 #, php-format
 msgid "At: %s"
 msgstr ""
@@ -174,12 +174,12 @@ msgstr ""
 "いルートがまだある場合には、fax検知のためのデフォルトのEメールアドレスにもな"
 "ります。"
 
-#: bin/fax2mail.php:79
+#: bin/fax2mail.php:81
 #, php-format
 msgid "Email-fax dying, file %s not found!"
 msgstr ""
 
-#: bin/fax2mail.php:47
+#: bin/fax2mail.php:49
 msgid ""
 "Email-fax dying, no destination found (User has no email!) and we arent "
 "keeping the file!"
@@ -197,11 +197,11 @@ msgstr "このユーザーがfaxを受信できるようにする"
 msgid "Enabled"
 msgstr "有効"
 
-#: bin/fax2mail.php:132
+#: bin/fax2mail.php:134
 msgid "Enclosed, please find a new fax"
 msgstr ""
 
-#: bin/fax2mail.php:128
+#: bin/fax2mail.php:130
 #, php-format
 msgid "Enclosed, please find a new fax from: %s"
 msgstr ""
@@ -258,7 +258,7 @@ msgstr ""
 msgid "Fax Options"
 msgstr "Faxオプション"
 
-#: Fax.class.php:944 bin/fax2mail.php:56
+#: Fax.class.php:944 bin/fax2mail.php:58
 msgid "Fax Recipient"
 msgstr "Fax受信者"
 
@@ -275,7 +275,7 @@ msgstr ""
 msgid "Fax user %s"
 msgstr "Fax ユーザー %s"
 
-#: bin/fax2mail.php:118 bin/fax2mail.php:140
+#: bin/fax2mail.php:120 bin/fax2mail.php:142
 #, php-format
 msgid "For: %s"
 msgstr ""
@@ -356,12 +356,12 @@ msgstr "最小転送レート"
 msgid "Minimum transfer rate used during fax rate negotiation."
 msgstr "faxレートネゴシエーション中に使用される最小転送レート"
 
-#: bin/fax2mail.php:97
+#: bin/fax2mail.php:99
 #, php-format
 msgid "New fax from: %s"
 msgstr ""
 
-#: bin/fax2mail.php:101
+#: bin/fax2mail.php:103
 msgid "New fax received"
 msgstr ""
 
@@ -388,7 +388,7 @@ msgstr ""
 msgid "None"
 msgstr ""
 
-#: bin/fax2mail.php:115 bin/fax2mail.php:136
+#: bin/fax2mail.php:117 bin/fax2mail.php:138
 #, php-format
 msgid "On: %s"
 msgstr ""
@@ -397,7 +397,7 @@ msgstr ""
 msgid "Outgoing Email address"
 msgstr ""
 
-#: bin/fax2mail.php:90
+#: bin/fax2mail.php:92
 msgid "Outgoing fax results"
 msgstr ""
 
@@ -418,7 +418,7 @@ msgstr ""
 msgid "Read fax user settings"
 msgstr ""
 
-#: bin/fax2mail.php:135
+#: bin/fax2mail.php:137
 #, php-format
 msgid "Received & processed: %s"
 msgstr ""
@@ -438,7 +438,7 @@ msgid ""
 "specify a size that size will be used."
 msgstr ""
 
-#: bin/fax2mail.php:112
+#: bin/fax2mail.php:114
 #, php-format
 msgid "Sent to %s"
 msgstr ""
@@ -455,7 +455,7 @@ msgstr ""
 "Sip: sip fax検知(t38)を使用します。asterisk 1.6.2以降と、sip設定ファイルで "
 "'faxdetect=yes' とする必要があります。"
 
-#: bin/fax2mail.php:113
+#: bin/fax2mail.php:115
 #, php-format
 msgid "Status: %s"
 msgstr ""
@@ -498,7 +498,7 @@ msgid ""
 "address defined so they will not be able to receive faxes over email,"
 msgstr ""
 
-#: bin/fax2mail.php:137
+#: bin/fax2mail.php:139
 #, php-format
 msgid "Via: %s"
 msgstr ""
