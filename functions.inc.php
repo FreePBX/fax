@@ -229,7 +229,7 @@ function fax_hookGet_config($engine){
 	} else {
 		$fax_settings = $faxC->getSettings();
 	}
-	if($fax_settings['force_detection'] == 'yes'){ //dont continue unless we have a fax module in asterisk
+	if(isset($fax_settings['force_detection']) && $fax_settings['force_detection'] == 'yes'){ //dont continue unless we have a fax module in asterisk
 		global $ext;
 		global $engine;
 		$routes = $faxC->getIncoming();
