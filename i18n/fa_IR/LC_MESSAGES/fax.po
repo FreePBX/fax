@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 06:58-0500\n"
+"POT-Creation-Date: 2026-12-15 00:56-0500\n"
 "PO-Revision-Date: 2016-08-26 03:04+0200\n"
 "Last-Translator: Media <mousavi.media@gmail.com>\n"
 "Language-Team: Persian (Iran) <http://weblate.freepbx.org/projects/freepbx/"
@@ -68,7 +68,7 @@ msgstr "فرمت پیوست"
 msgid "Attempt to detect faxes on this DID."
 msgstr "تلاش برای تشخیص دورنگار در این داخلی مستقیم."
 
-#: Fax.class.php:376
+#: Fax.class.php:374
 msgid "Author to pass to tiff2pdf's -a option"
 msgstr ""
 
@@ -76,7 +76,7 @@ msgstr ""
 msgid "Both"
 msgstr "هردو"
 
-#: Fax.class.php:648 views/view.coreDIDHook.php:83
+#: Fax.class.php:646 views/view.coreDIDHook.php:83
 msgid "Dahdi"
 msgstr "دهدی (Dahdi)"
 
@@ -96,22 +96,22 @@ msgstr "اندازه پیشفرض کاغذ"
 msgid "Detect Faxes"
 msgstr "تشخیص دورنگار"
 
-#: Fax.class.php:360 /usr/src/freepbx/fax/fax.i18n.php:12
+#: Fax.class.php:358 /usr/src/freepbx/fax/fax.i18n.php:12
 msgid "Dial System FAX"
 msgstr "سیستم شماره گیری دورنگار"
 
-#: Fax.class.php:380
+#: Fax.class.php:378
 msgid "Done!"
 msgstr ""
 
-#: Fax.class.php:180
+#: Fax.class.php:178
 msgid ""
 "ERROR: No FAX modules detected!<br>Fax-related dialplan will <b>NOT</b> be "
 "generated.<br>This module requires spandsp based app_fax (res_fax_spandsp."
 "so) to function."
 msgstr ""
 
-#: Fax.class.php:185
+#: Fax.class.php:183
 msgid ""
 "ERROR: No Fax license detected.<br>Fax-related dialplan will <b>NOT</b> be "
 "generated!<br>This module has detected that Fax for Asterisk is installed "
@@ -193,7 +193,7 @@ msgstr ""
 "to specify whether\n"
 "\\t\\t\\t to use ecm mode or not."
 
-#: Fax.class.php:194 Fax.class.php:208 Fax.class.php:652
+#: Fax.class.php:192 Fax.class.php:206 Fax.class.php:650
 msgid "Fax"
 msgstr "دورنگار"
 
@@ -201,11 +201,11 @@ msgstr "دورنگار"
 msgid "Fax Configuration"
 msgstr "تنظیمات دورنگار"
 
-#: Fax.class.php:661 views/view.coreDIDHook.php:191
+#: Fax.class.php:659 views/view.coreDIDHook.php:191
 msgid "Fax Destination"
 msgstr "مقصد دورنگار"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Detection"
 msgstr "تشخیص دورنگار"
 
@@ -213,7 +213,7 @@ msgstr "تشخیص دورنگار"
 msgid "Fax Detection Time"
 msgstr "زمان تشخیص دورنگار"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Detection Wait"
 msgstr "انتظار برای تشخیص دورنگار"
 
@@ -225,7 +225,7 @@ msgstr "تشخیص نوع دورنگار"
 msgid "Fax Email Destination"
 msgstr "ایمیل مقصد فکس"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Enabled"
 msgstr "دورنگار فعال"
 
@@ -233,7 +233,7 @@ msgstr "دورنگار فعال"
 msgid "Fax Options"
 msgstr "گزینه های دورنگار"
 
-#: Fax.class.php:794 bin/fax2mail.php:51
+#: Fax.class.php:792 bin/fax2mail.php:51
 msgid "Fax Recipient"
 msgstr "گیرنده دورنگار"
 
@@ -245,7 +245,7 @@ msgstr "زنگ فکس"
 msgid "Fax Service"
 msgstr ""
 
-#: Fax.class.php:846
+#: Fax.class.php:844
 #, php-format
 msgid "Fax user %s"
 msgstr "دورنگار کاربر %s"
@@ -270,7 +270,7 @@ msgstr ""
 "اطلاعات سربرگ که در بالای تمامی فکسهای ارسالی چاپ میشود.معمولا شامل اطلاعات "
 "شخص و یا شرکت ارسال کننده فکس میباشد."
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "How long to wait and try to detect fax"
 msgstr "مدت زمان انتظار برای شناسایی دورنگار"
 
@@ -284,7 +284,7 @@ msgstr ""
 "صدای زنگ خوردن را در این زمان خواهد شنید (i.e. the system wont \"answer\" "
 "the call, it will just play ringing)."
 
-#: Fax.class.php:824
+#: Fax.class.php:822
 #, php-format
 msgid "Inbound Fax Detection: %s (%s)"
 msgstr "تشخیص فکس های ورودی: %s (%s)"
@@ -293,7 +293,7 @@ msgstr "تشخیص فکس های ورودی: %s (%s)"
 msgid "Inherit"
 msgstr "ارثی"
 
-#: Fax.class.php:896
+#: Fax.class.php:894
 msgid "Invalid Email for Inbound Fax"
 msgstr "ایمیل نادرست برای ارسال دورنگار دریافتی"
 
@@ -389,7 +389,7 @@ msgstr "نتایج فکس ارسالی"
 msgid "PDF"
 msgstr "PDF"
 
-#: Fax.class.php:397
+#: Fax.class.php:395
 #, php-format
 msgid "Page Not Found (%s)!!!!"
 msgstr ""
@@ -407,7 +407,7 @@ msgstr ""
 msgid "Received & processed: %s"
 msgstr "رسیده و پردازش شده: %s"
 
-#: Fax.class.php:612
+#: Fax.class.php:610
 msgid "Reset"
 msgstr "بازنشانی"
 
@@ -446,7 +446,7 @@ msgstr ""
 msgid "Status: %s"
 msgstr ""
 
-#: Fax.class.php:612
+#: Fax.class.php:610
 msgid "Submit"
 msgstr "ارسال"
 
@@ -465,7 +465,7 @@ msgid ""
 "email clients."
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Type of fax detection to use (e.g. SIP or DAHDI)"
 msgstr "نوع شناسایی فکس مورد استفاده  (e.g. SIP or DAHDI)"
 
@@ -473,11 +473,11 @@ msgstr "نوع شناسایی فکس مورد استفاده  (e.g. SIP or DAHDI
 msgid "Type of fax detection to use."
 msgstr "نوع شناسایی فکس مورد استفاده."
 
-#: Fax.class.php:366
+#: Fax.class.php:364
 msgid "Upgrading configs.."
 msgstr ""
 
-#: Fax.class.php:896
+#: Fax.class.php:894
 #, php-format
 msgid ""
 "User Manager users '%s' have the ability to receive faxes but have no email "
@@ -502,7 +502,7 @@ msgstr ""
 "دستگاه فکس، hylafax + iaxmodem ،یا دیگر پلتفرم ها استفاده میکنید میتوانید "
 "نقشه تماس را به صورت دستی تولید کرده و در اینجا قرار دهید."
 
-#: Fax.class.php:661 views/view.coreDIDHook.php:203
+#: Fax.class.php:659 views/view.coreDIDHook.php:203
 msgid "Where to send the faxes"
 msgstr "محلی که دورنگارها به آنجا ارسال میشوند"
 
@@ -555,16 +555,16 @@ msgid ""
 "break faxing"
 msgstr "پایین ترین سرعت جابجایی شما روی 2400 تنظیم شده است"
 
-#: Fax.class.php:648
+#: Fax.class.php:646
 msgid "Zaptel"
 msgstr "زپتل"
 
-#: Fax.class.php:971
+#: Fax.class.php:969
 #, php-format
 msgid "gs not found, not converting %s"
 msgstr ""
 
-#: Fax.class.php:983
+#: Fax.class.php:981
 #, php-format
 msgid "tiff2pdf not found, not converting %s"
 msgstr ""

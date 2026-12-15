@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 06:58-0500\n"
+"POT-Creation-Date: 2026-12-15 00:56-0500\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
@@ -56,7 +56,7 @@ msgstr ""
 msgid "Attempt to detect faxes on this DID."
 msgstr ""
 
-#: Fax.class.php:376
+#: Fax.class.php:374
 msgid "Author to pass to tiff2pdf's -a option"
 msgstr ""
 
@@ -64,7 +64,7 @@ msgstr ""
 msgid "Both"
 msgstr ""
 
-#: Fax.class.php:648
+#: Fax.class.php:646
 #: views/view.coreDIDHook.php:83
 msgid "Dahdi"
 msgstr ""
@@ -85,22 +85,22 @@ msgstr ""
 msgid "Detect Faxes"
 msgstr ""
 
-#: Fax.class.php:360 /usr/src/freepbx/fax/fax.i18n.php:12
+#: Fax.class.php:358 /usr/src/freepbx/fax/fax.i18n.php:12
 msgid "Dial System FAX"
 msgstr ""
 
-#: Fax.class.php:380
+#: Fax.class.php:378
 msgid "Done!"
 msgstr ""
 
-#: Fax.class.php:180
+#: Fax.class.php:178
 msgid ""
 "ERROR: No FAX modules detected!<br>Fax-related dialplan will <b>NOT</b> be "
 "generated.<br>This module requires spandsp based app_fax (res_fax_spandsp."
 "so) to function."
 msgstr ""
 
-#: Fax.class.php:185
+#: Fax.class.php:183
 msgid ""
 "ERROR: No Fax license detected.<br>Fax-related dialplan will <b>NOT</b> be "
 "generated!<br>This module has detected that Fax for Asterisk is installed "
@@ -168,9 +168,9 @@ msgid ""
 "\t\t\t to use ecm mode or not."
 msgstr ""
 
-#: Fax.class.php:194
-#: Fax.class.php:208
-#: Fax.class.php:652
+#: Fax.class.php:192
+#: Fax.class.php:206
+#: Fax.class.php:650
 msgid "Fax"
 msgstr ""
 
@@ -178,12 +178,12 @@ msgstr ""
 msgid "Fax Configuration"
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 #: views/view.coreDIDHook.php:191
 msgid "Fax Destination"
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Detection"
 msgstr ""
 
@@ -191,7 +191,7 @@ msgstr ""
 msgid "Fax Detection Time"
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Detection Wait"
 msgstr ""
 
@@ -203,7 +203,7 @@ msgstr ""
 msgid "Fax Email Destination"
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Enabled"
 msgstr ""
 
@@ -211,7 +211,7 @@ msgstr ""
 msgid "Fax Options"
 msgstr ""
 
-#: Fax.class.php:794
+#: Fax.class.php:792
 #: bin/fax2mail.php:51
 msgid "Fax Recipient"
 msgstr ""
@@ -224,7 +224,7 @@ msgstr ""
 msgid "Fax Service"
 msgstr ""
 
-#: Fax.class.php:846
+#: Fax.class.php:844
 #, php-format
 msgid "Fax user %s"
 msgstr ""
@@ -246,7 +246,7 @@ msgid ""
 "person or entity sending the fax."
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "How long to wait and try to detect fax"
 msgstr ""
 
@@ -257,7 +257,7 @@ msgid ""
 "\"answer\" the call, it will just play ringing)."
 msgstr ""
 
-#: Fax.class.php:824
+#: Fax.class.php:822
 #, php-format
 msgid "Inbound Fax Detection: %s (%s)"
 msgstr ""
@@ -267,7 +267,7 @@ msgstr ""
 msgid "Inherit"
 msgstr ""
 
-#: Fax.class.php:896
+#: Fax.class.php:894
 msgid "Invalid Email for Inbound Fax"
 msgstr ""
 
@@ -359,7 +359,7 @@ msgstr ""
 msgid "PDF"
 msgstr ""
 
-#: Fax.class.php:397
+#: Fax.class.php:395
 #, php-format
 msgid "Page Not Found (%s)!!!!"
 msgstr ""
@@ -377,7 +377,7 @@ msgstr ""
 msgid "Received & processed: %s"
 msgstr ""
 
-#: Fax.class.php:612
+#: Fax.class.php:610
 msgid "Reset"
 msgstr ""
 
@@ -412,7 +412,7 @@ msgstr ""
 msgid "Status: %s"
 msgstr ""
 
-#: Fax.class.php:612
+#: Fax.class.php:610
 msgid "Submit"
 msgstr ""
 
@@ -431,7 +431,7 @@ msgid ""
 "email clients."
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Type of fax detection to use (e.g. SIP or DAHDI)"
 msgstr ""
 
@@ -439,11 +439,11 @@ msgstr ""
 msgid "Type of fax detection to use."
 msgstr ""
 
-#: Fax.class.php:366
+#: Fax.class.php:364
 msgid "Upgrading configs.."
 msgstr ""
 
-#: Fax.class.php:896
+#: Fax.class.php:894
 #, php-format
 msgid ""
 "User Manager users '%s' have the ability to receive faxes but have no email "
@@ -463,7 +463,7 @@ msgid ""
 "to be generated here."
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 #: views/view.coreDIDHook.php:203
 msgid "Where to send the faxes"
 msgstr ""
@@ -517,16 +517,16 @@ msgid ""
 "break faxing"
 msgstr ""
 
-#: Fax.class.php:648
+#: Fax.class.php:646
 msgid "Zaptel"
 msgstr ""
 
-#: Fax.class.php:971
+#: Fax.class.php:969
 #, php-format
 msgid "gs not found, not converting %s"
 msgstr ""
 
-#: Fax.class.php:983
+#: Fax.class.php:981
 #, php-format
 msgid "tiff2pdf not found, not converting %s"
 msgstr ""

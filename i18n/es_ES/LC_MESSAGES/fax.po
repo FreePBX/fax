@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 06:58-0500\n"
+"POT-Creation-Date: 2026-12-15 00:56-0500\n"
 "PO-Revision-Date: 2018-07-18 19:14+0000\n"
 "Last-Translator: Elvita Crespo <ecrespo@sangoma.com>\n"
 "Language-Team: Spanish <http://*/projects/freepbx/fax/es/>\n"
@@ -68,7 +68,7 @@ msgstr "Formato de Anexos"
 msgid "Attempt to detect faxes on this DID."
 msgstr "Intentar detectar faxes en este DID."
 
-#: Fax.class.php:376
+#: Fax.class.php:374
 msgid "Author to pass to tiff2pdf's -a option"
 msgstr ""
 
@@ -76,7 +76,7 @@ msgstr ""
 msgid "Both"
 msgstr "Ambos"
 
-#: Fax.class.php:648 views/view.coreDIDHook.php:83
+#: Fax.class.php:646 views/view.coreDIDHook.php:83
 msgid "Dahdi"
 msgstr "DAHDi"
 
@@ -96,22 +96,22 @@ msgstr "Tamaño de papel por defecto"
 msgid "Detect Faxes"
 msgstr "Detección de Faxes"
 
-#: Fax.class.php:360 /usr/src/freepbx/fax/fax.i18n.php:12
+#: Fax.class.php:358 /usr/src/freepbx/fax/fax.i18n.php:12
 msgid "Dial System FAX"
 msgstr "Marcación Sistema FAX"
 
-#: Fax.class.php:380
+#: Fax.class.php:378
 msgid "Done!"
 msgstr ""
 
-#: Fax.class.php:180
+#: Fax.class.php:178
 msgid ""
 "ERROR: No FAX modules detected!<br>Fax-related dialplan will <b>NOT</b> be "
 "generated.<br>This module requires spandsp based app_fax (res_fax_spandsp."
 "so) to function."
 msgstr ""
 
-#: Fax.class.php:185
+#: Fax.class.php:183
 msgid ""
 "ERROR: No Fax license detected.<br>Fax-related dialplan will <b>NOT</b> be "
 "generated!<br>This module has detected that Fax for Asterisk is installed "
@@ -191,7 +191,7 @@ msgstr ""
 "Modo de Corrección de Errores (ECM) se utiliza para especificar si ↵\n"
 " →→→ usar el modo ECM o no."
 
-#: Fax.class.php:194 Fax.class.php:208 Fax.class.php:652
+#: Fax.class.php:192 Fax.class.php:206 Fax.class.php:650
 msgid "Fax"
 msgstr "Fax"
 
@@ -199,11 +199,11 @@ msgstr "Fax"
 msgid "Fax Configuration"
 msgstr "Configuracion de Fax"
 
-#: Fax.class.php:661 views/view.coreDIDHook.php:191
+#: Fax.class.php:659 views/view.coreDIDHook.php:191
 msgid "Fax Destination"
 msgstr "Destino de Fax"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Detection"
 msgstr "Detección de Fax"
 
@@ -211,7 +211,7 @@ msgstr "Detección de Fax"
 msgid "Fax Detection Time"
 msgstr "Tiempo Detección Fax"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Detection Wait"
 msgstr "Espera Detección de Fax"
 
@@ -223,7 +223,7 @@ msgstr "Tipo de detección de Fax"
 msgid "Fax Email Destination"
 msgstr "Destino Correo Fax"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Enabled"
 msgstr "Fax Habilitado"
 
@@ -231,7 +231,7 @@ msgstr "Fax Habilitado"
 msgid "Fax Options"
 msgstr "Opciones de Fax"
 
-#: Fax.class.php:794 bin/fax2mail.php:51
+#: Fax.class.php:792 bin/fax2mail.php:51
 msgid "Fax Recipient"
 msgstr "Destinatario de fax"
 
@@ -243,7 +243,7 @@ msgstr "Timbre Fax"
 msgid "Fax Service"
 msgstr ""
 
-#: Fax.class.php:846
+#: Fax.class.php:844
 #, php-format
 msgid "Fax user %s"
 msgstr "Usuario Fax %s"
@@ -269,7 +269,7 @@ msgstr ""
 "fax y aparece impreso en la parte superior de cada página. Por lo general, "
 "contiene el nombre de la persona o entidad que envía el fax."
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "How long to wait and try to detect fax"
 msgstr "Cuanto esperar y tratar de detectar fax"
 
@@ -284,7 +284,7 @@ msgstr ""
 "de tiempo (es decir, el sistema no \"contestara\" a la llamada, simplemente "
 "timbrara)."
 
-#: Fax.class.php:824
+#: Fax.class.php:822
 #, php-format
 msgid "Inbound Fax Detection: %s (%s)"
 msgstr "Detección Fax Entrante: %s (%s)"
@@ -293,7 +293,7 @@ msgstr "Detección Fax Entrante: %s (%s)"
 msgid "Inherit"
 msgstr "heredado"
 
-#: Fax.class.php:896
+#: Fax.class.php:894
 msgid "Invalid Email for Inbound Fax"
 msgstr "Correo Invalido para Fax entrante"
 
@@ -392,7 +392,7 @@ msgstr "Resultado de fax Salientes"
 msgid "PDF"
 msgstr "PDF"
 
-#: Fax.class.php:397
+#: Fax.class.php:395
 #, php-format
 msgid "Page Not Found (%s)!!!!"
 msgstr ""
@@ -410,7 +410,7 @@ msgstr ""
 msgid "Received & processed: %s"
 msgstr "Recibido & Procesado: %s"
 
-#: Fax.class.php:612
+#: Fax.class.php:610
 msgid "Reset"
 msgstr "Reinicio"
 
@@ -450,7 +450,7 @@ msgstr ""
 msgid "Status: %s"
 msgstr ""
 
-#: Fax.class.php:612
+#: Fax.class.php:610
 msgid "Submit"
 msgstr "Enviar"
 
@@ -474,7 +474,7 @@ msgstr ""
 "com>'. La segunda opción mostrará 'Fax User' en el campo 'From' en la "
 "mayoría de los clientes de correo electrónico."
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Type of fax detection to use (e.g. SIP or DAHDI)"
 msgstr "Tipo de detección de fax a usar (ej. SIP o DAHDI)"
 
@@ -482,11 +482,11 @@ msgstr "Tipo de detección de fax a usar (ej. SIP o DAHDI)"
 msgid "Type of fax detection to use."
 msgstr "Tipo de detección de fax a utilizar."
 
-#: Fax.class.php:366
+#: Fax.class.php:364
 msgid "Upgrading configs.."
 msgstr ""
 
-#: Fax.class.php:896
+#: Fax.class.php:894
 #, php-format
 msgid ""
 "User Manager users '%s' have the ability to receive faxes but have no email "
@@ -513,7 +513,7 @@ msgstr ""
 "configuraciones de fax externas se puede forzar el dialplan a que se genere "
 "aquí."
 
-#: Fax.class.php:661 views/view.coreDIDHook.php:203
+#: Fax.class.php:659 views/view.coreDIDHook.php:203
 msgid "Where to send the faxes"
 msgstr "Donde enviar los faxes"
 
@@ -571,16 +571,16 @@ msgstr ""
 "Su mínima tasa de transferencia esta configurada en 2400 y en ciertas "
 "circunstancias esto puede romper el servicio  de faxes"
 
-#: Fax.class.php:648
+#: Fax.class.php:646
 msgid "Zaptel"
 msgstr "zaptel"
 
-#: Fax.class.php:971
+#: Fax.class.php:969
 #, php-format
 msgid "gs not found, not converting %s"
 msgstr ""
 
-#: Fax.class.php:983
+#: Fax.class.php:981
 #, php-format
 msgid "tiff2pdf not found, not converting %s"
 msgstr ""

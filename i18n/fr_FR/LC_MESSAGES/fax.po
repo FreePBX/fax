@@ -20,7 +20,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: traduction francaise du module FAX\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-19 06:58-0500\n"
+"POT-Creation-Date: 2026-12-15 00:56-0500\n"
 "PO-Revision-Date: 2016-02-04 23:22+0200\n"
 "Last-Translator: Nicolas Riendeau <freepbx@riendeau.org>\n"
 "Language-Team: French <http://weblate.freepbx.org/projects/freepbx/fax/fr_FR/"
@@ -82,7 +82,7 @@ msgstr "Format de pièce jointe"
 msgid "Attempt to detect faxes on this DID."
 msgstr "Essayer de détecter les télécopies sur ce DID."
 
-#: Fax.class.php:376
+#: Fax.class.php:374
 msgid "Author to pass to tiff2pdf's -a option"
 msgstr ""
 
@@ -90,7 +90,7 @@ msgstr ""
 msgid "Both"
 msgstr "Les deux"
 
-#: Fax.class.php:648 views/view.coreDIDHook.php:83
+#: Fax.class.php:646 views/view.coreDIDHook.php:83
 msgid "Dahdi"
 msgstr "Dahdi"
 
@@ -110,22 +110,22 @@ msgstr "Format de papier par défaut"
 msgid "Detect Faxes"
 msgstr "Détecter les télécopies"
 
-#: Fax.class.php:360 /usr/src/freepbx/fax/fax.i18n.php:12
+#: Fax.class.php:358 /usr/src/freepbx/fax/fax.i18n.php:12
 msgid "Dial System FAX"
 msgstr "Système d'appel de télécopie"
 
-#: Fax.class.php:380
+#: Fax.class.php:378
 msgid "Done!"
 msgstr ""
 
-#: Fax.class.php:180
+#: Fax.class.php:178
 msgid ""
 "ERROR: No FAX modules detected!<br>Fax-related dialplan will <b>NOT</b> be "
 "generated.<br>This module requires spandsp based app_fax (res_fax_spandsp."
 "so) to function."
 msgstr ""
 
-#: Fax.class.php:185
+#: Fax.class.php:183
 msgid ""
 "ERROR: No Fax license detected.<br>Fax-related dialplan will <b>NOT</b> be "
 "generated!<br>This module has detected that Fax for Asterisk is installed "
@@ -200,7 +200,7 @@ msgid ""
 "\t\t\t to use ecm mode or not."
 msgstr ""
 
-#: Fax.class.php:194 Fax.class.php:208 Fax.class.php:652
+#: Fax.class.php:192 Fax.class.php:206 Fax.class.php:650
 msgid "Fax"
 msgstr "Télécopieur"
 
@@ -208,11 +208,11 @@ msgstr "Télécopieur"
 msgid "Fax Configuration"
 msgstr "Configuration du télécopieur"
 
-#: Fax.class.php:661 views/view.coreDIDHook.php:191
+#: Fax.class.php:659 views/view.coreDIDHook.php:191
 msgid "Fax Destination"
 msgstr "Destination du télécopieur"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Detection"
 msgstr "Détection de télécopie"
 
@@ -220,7 +220,7 @@ msgstr "Détection de télécopie"
 msgid "Fax Detection Time"
 msgstr "Durée de détection"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Detection Wait"
 msgstr ""
 
@@ -232,7 +232,7 @@ msgstr "Type de détection"
 msgid "Fax Email Destination"
 msgstr "Email de destination du Fax"
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Fax Enabled"
 msgstr "Télécopieur activé"
 
@@ -240,7 +240,7 @@ msgstr "Télécopieur activé"
 msgid "Fax Options"
 msgstr "Options de télécopie"
 
-#: Fax.class.php:794 bin/fax2mail.php:51
+#: Fax.class.php:792 bin/fax2mail.php:51
 msgid "Fax Recipient"
 msgstr "Destinataire de la télécopie"
 
@@ -252,7 +252,7 @@ msgstr ""
 msgid "Fax Service"
 msgstr ""
 
-#: Fax.class.php:846
+#: Fax.class.php:844
 #, php-format
 msgid "Fax user %s"
 msgstr "Utilisateur de télécopie %s"
@@ -278,7 +278,7 @@ msgstr ""
 "et sont imprimées en haut de chaque page. Elles contiennent généralement le "
 "nom de la personne ou de l'entité qui émet la télécopie."
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "How long to wait and try to detect fax"
 msgstr "Combien de temps attendre pour tenter de détecter une télécopie"
 
@@ -289,7 +289,7 @@ msgid ""
 "\"answer\" the call, it will just play ringing)."
 msgstr ""
 
-#: Fax.class.php:824
+#: Fax.class.php:822
 #, php-format
 msgid "Inbound Fax Detection: %s (%s)"
 msgstr "Détection Fax entrant : %s (%s)"
@@ -298,7 +298,7 @@ msgstr "Détection Fax entrant : %s (%s)"
 msgid "Inherit"
 msgstr "Hérite"
 
-#: Fax.class.php:896
+#: Fax.class.php:894
 msgid "Invalid Email for Inbound Fax"
 msgstr "Courriel invalide pour les télécopies entrantes"
 
@@ -392,7 +392,7 @@ msgstr ""
 msgid "PDF"
 msgstr "PDF"
 
-#: Fax.class.php:397
+#: Fax.class.php:395
 #, php-format
 msgid "Page Not Found (%s)!!!!"
 msgstr ""
@@ -410,7 +410,7 @@ msgstr ""
 msgid "Received & processed: %s"
 msgstr "Reçue et traitée : %s"
 
-#: Fax.class.php:612
+#: Fax.class.php:610
 msgid "Reset"
 msgstr "Réinitialiser"
 
@@ -447,7 +447,7 @@ msgstr ""
 msgid "Status: %s"
 msgstr ""
 
-#: Fax.class.php:612
+#: Fax.class.php:610
 msgid "Submit"
 msgstr "Soumettre"
 
@@ -468,7 +468,7 @@ msgid ""
 "email clients."
 msgstr ""
 
-#: Fax.class.php:661
+#: Fax.class.php:659
 msgid "Type of fax detection to use (e.g. SIP or DAHDI)"
 msgstr "Type de détection de télécopie à utiliser (e.g. SIP ou DAHDI)"
 
@@ -476,11 +476,11 @@ msgstr "Type de détection de télécopie à utiliser (e.g. SIP ou DAHDI)"
 msgid "Type of fax detection to use."
 msgstr "Type de détection de télécopie à utiliser"
 
-#: Fax.class.php:366
+#: Fax.class.php:364
 msgid "Upgrading configs.."
 msgstr ""
 
-#: Fax.class.php:896
+#: Fax.class.php:894
 #, php-format
 msgid ""
 "User Manager users '%s' have the ability to receive faxes but have no email "
@@ -504,7 +504,7 @@ msgstr ""
 "télécopieur, hylafax+iaxmodem, ou tout autre fax externe, vous pouvez alors "
 "forcer le plan de numérotation en utilisant cette option."
 
-#: Fax.class.php:661 views/view.coreDIDHook.php:203
+#: Fax.class.php:659 views/view.coreDIDHook.php:203
 msgid "Where to send the faxes"
 msgstr "Où envoyer les télécopies"
 
@@ -558,16 +558,16 @@ msgid ""
 "break faxing"
 msgstr ""
 
-#: Fax.class.php:648
+#: Fax.class.php:646
 msgid "Zaptel"
 msgstr "Zaptel"
 
-#: Fax.class.php:971
+#: Fax.class.php:969
 #, php-format
 msgid "gs not found, not converting %s"
 msgstr ""
 
-#: Fax.class.php:983
+#: Fax.class.php:981
 #, php-format
 msgid "tiff2pdf not found, not converting %s"
 msgstr ""
